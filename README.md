@@ -1,7 +1,7 @@
 ## Watchlist Market App
 
 Watchlist is a modern stock market web application built with Next.js, designed to help users track their favorite stocks, receive daily market news, and manage personalized watchlists. The app features robust authentication, real-time updates, and automated email notifications.
-
+Check it out: https://watchlist-two-mu.vercel.app/sign-in
 ### Tech Stack
 
 - **Next.js** (App Router, SSR, API routes)
